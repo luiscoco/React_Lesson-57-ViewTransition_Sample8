@@ -1,0 +1,66 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #111827;
+  color: #e5e7eb;
+}
+
+.router-demo {
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: #020617;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+  min-width: 320px;
+}
+
+nav {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+nav button {
+  flex: 1;
+  padding: 0.5rem 0.75rem;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: #1f2937;
+  color: #f9fafb;
+  font-weight: 500;
+}
+
+nav button:disabled {
+  background: #4b5563;
+  cursor: default;
+}
+
+.route-view {
+  padding: 1rem;
+  border-radius: 0.75rem;
+  background: #0f172a;
+  border: 1px solid #1f2937;
+}
+
+.route-view h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.5rem;
+}
+
+/* Placeholder classes matching the example.
+ * In a real project you would define ::view-transition-old/new
+ * animations for these names.
+ */
+.vt-slide-left {
+}
+
+.vt-slide-right {
+}
